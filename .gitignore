@@ -1,0 +1,13 @@
+# Temporary files
+*.tmp
+*.log
+*.pcapng~
+*.pcap~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
