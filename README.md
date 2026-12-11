@@ -160,7 +160,7 @@ wireshark-packet-investigation/
 │   ├── http/
 │   │   └── http-traffic.png
 │   └── tcp/
-│       └── Pasted image.png
+│       └── tcp-handshake.png
 │
 └── README.md
 ```
