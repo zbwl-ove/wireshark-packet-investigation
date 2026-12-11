@@ -177,8 +177,3 @@ Packet captures may contain network metadata. Sensitive information should be re
 ---
 
 **Project Status:** DNS, HTTP, and TCP investigations completed.
-Packet captures may contain network metadata. Sensitive information should be reviewed and sanitized before public sharing.
-
----
-
-**Project Status:** DNS, HTTP, and TCP investigations completed.
