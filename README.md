@@ -2,7 +2,7 @@
 
 A hands-on network analysis project focused on capturing, inspecting, and understanding network traffic using Wireshark.
 
-The project covers three fundamental network protocols: DNS, HTTP, and TCP. Each investigation includes packet captures, practical analysis, and supporting evidence.
+This project covers three fundamental network protocols: DNS, HTTP, and TCP. Each investigation includes packet captures, practical analysis, and supporting evidence.
 
 ## Project Objectives
 
@@ -11,7 +11,7 @@ The project covers three fundamental network protocols: DNS, HTTP, and TCP. Each
 - Inspect HTTP requests and server responses.
 - Investigate TCP connection establishment.
 - Identify important packet fields and protocol behavior.
-- Document findings with packet captures and screenshots.
+- Document findings using packet captures and screenshots.
 
 ## Environment & Tools
 
@@ -28,6 +28,7 @@ The project covers three fundamental network protocols: DNS, HTTP, and TCP. Each
 ## 1. DNS Traffic Analysis
 
 ### Objective
+
 Capture and analyze DNS queries and responses to understand how domain name resolution works.
 
 ### Methodology
@@ -52,7 +53,7 @@ Capture and analyze DNS queries and responses to understand how domain name reso
 - Identified DNS query and response communication.
 - Observed A and AAAA record requests.
 - Identified source and destination IP addresses.
-- Examined DNS response records and timing.
+- Examined DNS response records and response timing.
 
 ### Evidence
 
@@ -64,6 +65,7 @@ Capture and analyze DNS queries and responses to understand how domain name reso
 ## 2. HTTP Traffic Analysis
 
 ### Objective
+
 Capture and inspect HTTP communication between a client and a web server.
 
 ### Methodology
@@ -88,7 +90,7 @@ Capture and inspect HTTP communication between a client and a web server.
 - Identified HTTP GET requests.
 - Observed successful HTTP responses.
 - Inspected requested resources and response headers.
-- Observed HTTP communication in packet captures.
+- Examined HTTP communication in packet captures.
 
 ### Evidence
 
@@ -100,6 +102,7 @@ Capture and inspect HTTP communication between a client and a web server.
 ## 3. TCP Traffic Analysis
 
 ### Objective
+
 Capture and investigate TCP connection establishment and understand the TCP Three-Way Handshake.
 
 ### Methodology
@@ -114,9 +117,9 @@ Capture and investigate TCP connection establishment and understand the TCP Thre
 
 | TCP Flag | Purpose |
 |---|---|
-| SYN | Initiates a TCP connection |
-| SYN-ACK | Acknowledges the request and responds |
-| ACK | Acknowledges the server's response |
+| SYN | Initiates a TCP connection. |
+| SYN-ACK | Acknowledges the connection request and responds. |
+| ACK | Acknowledges the server's response. |
 
 ### Key Findings
 
@@ -127,7 +130,7 @@ Capture and investigate TCP connection establishment and understand the TCP Thre
 
 ### Evidence
 
-- [View TCP Handshake Screenshot](screenshots/tcp/Pasted%20image.png)
+- [View TCP Handshake Screenshot](screenshots/tcp/tcp-handshake.png)
 - [View TCP Packet Capture](captures/tcp-capture.pcapng)
 
 ---
@@ -169,6 +172,11 @@ wireshark-packet-investigation/
 
 This project was conducted for educational purposes using network traffic generated during personal lab exercises.
 
+Packet captures may contain network metadata. Sensitive information should be reviewed and sanitized before public sharing.
+
+---
+
+**Project Status:** DNS, HTTP, and TCP investigations completed.
 Packet captures may contain network metadata. Sensitive information should be reviewed and sanitized before public sharing.
 
 ---
